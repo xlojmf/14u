@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>14U Consultoria - Serviços Imobiliários</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="14U Consultoria - Transformamos espaços em experiências excepcionais, oferecendo serviços imobiliários completos e personalizados.">
+</head>
+<body>
+    <!-- Navbar -->
+    <header id="navbar" class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-content">
+                    <span class="logo-text">14U</span>
+                    <span class="logo-subtitle">Consultoria</span>
+                </div>
+            </a>
+            
+            <div class="nav-right">
+                <nav class="nav-menu">
+                    <a href="#services" class="nav-link">Serviços</a>
+                    <a href="#about" class="nav-link">Sobre Nós</a>
+                    <a href="#contact" class="nav-link">Contacto</a>
+                </nav>
+                
+                <div class="language-switcher">
+                    <button data-lang="pt" class="lang-btn active">PT</button>
+                    <span>|</span>
+                    <button data-lang="en" class="lang-btn">EN</button>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <button class="close-menu-btn">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="mobile-menu-content">
+            <a href="#services" class="mobile-nav-link">Serviços</a>
+            <a href="#about" class="mobile-nav-link">Sobre Nós</a>
+            <a href="#contact" class="mobile-nav-link">Contacto</a>
+        </div>
+    </div>
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="glass-card">
+                <span class="subtitle" data-lang-key="excellence">Excelência em Consultoria</span>
+                <h1 class="title" data-lang-key="transform-spaces">Transformamos Espaços em Experiências Excepcionais</h1>
+                <p class="description" data-lang-key="experts">Somos especialistas em consultoria, oferecendo serviços completos desde a idealização até à gestão e manutenção de projetos.</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-glass" data-lang-key="contact-us">Contacte-nos</a>
+                </div>
+            </div>
+        </div>
+        <button class="scroll-down-btn" aria-label="Scroll to services">
+            <i class="fas fa-chevron-down"></i>
+        </button>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-badge" data-lang-key="our-specialties">Nossas Especialidades</span>
+                <h2 class="section-title" data-lang-key="activity-areas">Áreas de Atividade</h2>
+                <p class="section-desc" data-lang-key="services-desc">Oferecemos um conjunto completo de serviços imobiliários para atender a todas as suas necessidades, desde a aquisição até à gestão e manutenção.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="service-title" data-lang-key="buy-sell">Compra e Venda de Imóveis</h3>
+                    <p class="service-desc" data-lang-key="buy-sell-desc">Especialistas em transações imobiliárias, garantindo processos seguros e eficientes para compradores e vendedores.</p>
+                </div>
+                
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3 class="service-title" data-lang-key="admin-rental">Administração e Arrendamento</h3>
+                    <p class="service-desc" data-lang-key="admin-rental-desc">Gestão profissional de imóveis próprios e de terceiros, maximizando o retorno do seu investimento.</p>
+                </div>
+                
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="service-title" data-lang-key="condo-admin">Administração de Condomínios</h3>
+                    <p class="service-desc" data-lang-key="condo-admin-desc">Soluções completas para a gestão eficaz e transparente de condomínios residenciais e comerciais.</p>
+                </div>
+                
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-map"></i>
+                    </div>
+                    <h3 class="service-title" data-lang-key="building-support">Apoio aos Edifícios</h3>
+                    <p class="service-desc" data-lang-key="building-support-desc">Serviços de limpeza, manutenção de jardins e piscinas, garantindo o cuidado integral dos seus espaços.</p>
+                </div>
+                
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-ruler"></i>
+                    </div>
+                    <h3 class="service-title" data-lang-key="real-estate-promotion">Promoção Imobiliária</h3>
+                    <p class="service-desc" data-lang-key="real-estate-promotion-desc">Desenvolvimento de projetos imobiliários inovadores, desde a concepção até à comercialização.</p>
+                </div>
+                
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="service-title" data-lang-key="consulting-design">Consultoria e Design</h3>
+                    <p class="service-desc" data-lang-key="consulting-design-desc">Serviços especializados de consultoria, design e fotografia para valorizar e destacar os seus imóveis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-on-scroll">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1488972685288-c3fd157d7c7a?auto=format&fit=crop&q=80&w=1920" alt="Modern Building" class="main-image">
+                        <div class="experience-badge">
+                            <div class="badge-content">
+                                <span class="badge-number">3+</span>
+                                <p class="badge-text" data-lang-key="years-experience">Anos de experiência no mercado imobiliário</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-content reveal-on-scroll">
+                    <span class="section-badge" data-lang-key="about-us">Sobre Nós</span>
+                    <h2 class="section-title" data-lang-key="who-we-are">Quem Somos</h2>
+                    <p class="about-desc" data-lang-key="about-desc-1">A 14U é uma empresa especializada em serviços imobiliários, oferecendo soluções completas que vão desde a compra e venda até à administração e manutenção de propriedades.</p>
+                    <p class="about-desc" data-lang-key="about-desc-2">Com mais de 3 anos de experiência no mercado, destacamo-nos pela excelência nos serviços prestados e pelo compromisso com a satisfação dos nossos clientes.</p>
+                    
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="value-title" data-lang-key="professionalism">Profissionalismo</h4>
+                                <p class="value-desc" data-lang-key="professionalism-desc">Abordagem profissional em todos os aspectos do nosso trabalho.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="value-title" data-lang-key="innovation">Inovação</h4>
+                                <p class="value-desc" data-lang-key="innovation-desc">Soluções criativas e inovadoras para cada projeto.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="value-title" data-lang-key="excellence-value">Excelência</h4>
+                                <p class="value-desc" data-lang-key="excellence-desc">Compromisso com a qualidade em todos os detalhes.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="value-title" data-lang-key="trust">Confiança</h4>
+                                <p class="value-desc" data-lang-key="trust-desc">Relações baseadas na transparência e confiança.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary" data-lang-key="contact-us">Contacte-nos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-badge" data-lang-key="get-in-touch">Entre em Contacto</span>
+                <h2 class="section-title" data-lang-key="talk-to-us">Fale Connosco</h2>
+                <p class="section-desc" data-lang-key="contact-desc">Estamos disponíveis para esclarecer todas as suas dúvidas e ajudar em qualquer questão de consultoria.</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info reveal-on-scroll">
+                    <h3 class="contact-info-title" data-lang-key="contact-info">Informações de Contacto</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4 data-lang-key="address">Morada</h4>
+                            <p>Rua dos Choupos, n.° 158<br>4100-160 Porto, Portugal</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4 data-lang-key="email">Email</h4>
+                            <p>oneforu@protonmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="footer-logo">
+                        <span class="footer-logo-text">14U</span>
+                        <span class="footer-logo-subtitle">Consultoria</span>
+                    </a>
+                    <p class="footer-desc" data-lang-key="transform-spaces-footer">Transformamos espaços em experiências excepcionais, oferecendo serviços imobiliários completos e personalizados.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-lang-key="services-footer">Serviços</h4>
+                    <ul>
+                        <li><a href="#services" data-lang-key="buy-sell-footer">Compra e Venda</a></li>
+                        <li><a href="#services" data-lang-key="admin-rental-footer">Administração e Arrendamento</a></li>
+                        <li><a href="#services" data-lang-key="condo-admin-footer">Administração de Condomínios</a></li>
+                        <li><a href="#services" data-lang-key="building-maintenance">Manutenção de Edifícios</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-lang-key="explore">Explorar</h4>
+                    <ul>
+                        <li><a href="#about" data-lang-key="about-us-footer">Sobre Nós</a></li>
+                        <li><a href="#" data-lang-key="projects">Projetos</a></li>
+                        <li><a href="#" data-lang-key="blog">Blog</a></li>
+                        <li><a href="#contact" data-lang-key="contact-footer">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4 data-lang-key="contact-footer">Contacto</h4>
+                    <p>Rua dos Choupos, n.° 158<br>4100-160 Porto, Portugal</p>
+                    <p>oneforu@protonmail.com</p>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 14U Consultoria. <span data-lang-key="rights-reserved">Todos os direitos reservados.</span></p>
+                <div class="legal-links">
+                    <a href="#" data-lang-key="privacy-policy">Política de Privacidade</a>
+                    <a href="#" data-lang-key="terms-of-service">Termos de Serviço</a>
+                    <a href="#" data-lang-key="cookies">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="assets/js/scripts.js"></script>
+</body>
+</html>
